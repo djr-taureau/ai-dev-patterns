@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<evaluation>
+    <qa_pair>
+        <question>What is 2 + 2?</question>
+        <answer>4</answer>
+    </qa_pair>
+    <qa_pair>
+        <question>What is the capital of France?</question>
+        <answer>Paris</answer>
+    </qa_pair>
+    <qa_pair>
+        <question>List the first three prime numbers separated by commas.</question>
+        <answer>2, 3, 5</answer>
+    </qa_pair>
+</evaluation>
