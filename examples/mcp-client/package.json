@@ -1,0 +1,20 @@
+{
+  "name": "mcp-client-example",
+  "version": "1.0.0",
+  "description": "MCP client connection utilities for TypeScript",
+  "type": "module",
+  "main": "dist/mcp-connection.js",
+  "types": "dist/mcp-connection.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "example": "tsx example.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}
